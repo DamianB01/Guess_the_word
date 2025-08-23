@@ -27,16 +27,16 @@ The program selects a random word from a list, and the player has to guess it by
 
 ## 📋 Example
 
-Enter the letter: e
-No
-Enter the letter: a
-Yes
-Enter the letter: i
-Yes
-Enter the letter: r
-Yes
-Enter the letter: t
-Yes
-What is an answer? important
-Yes! You won! Important is a correct answer
-Press 1 if you wanna play again 0
+Enter the letter: e  
+No  
+Enter the letter: a  
+Yes  
+Enter the letter: i  
+Yes  
+Enter the letter: r  
+Yes  
+Enter the letter: t  
+Yes  
+What is an answer? important  
+Yes! You won! Important is a correct answer  
+Press 1 if you wanna play again 0  

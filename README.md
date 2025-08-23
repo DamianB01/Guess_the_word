@@ -1,4 +1,4 @@
-## 🎮 Word Guessing Game
+# 🎮 Word Guessing Game
 
 A simple word guessing game built in Python.  
 The program selects a random word from a list, and the player has to guess it by entering single letters. After 5 attempts, the player tries to guess the full word.
